@@ -1,0 +1,25 @@
+# Unreal Engine 5 generated folders (for when UE5 project is added tomorrow)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Python & OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

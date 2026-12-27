@@ -1,0 +1,10 @@
+---,DisplayName,Guild,PlayerRank,IQ,STR,Beauty,EQ,SignatureAbility,AI_BehaviorNote
+Char_LamChi,Lam Chi,Đường Vân Các,A (Tiềm năng S),70,40,50,300,"Thấu Kính EQ 300 + Huyết mạch Cỏ Dại + Tiểu Hắc + Mạc Cẫn","Nhân vật người chơi điều khiển (Góc nhìn thứ nhất). Khởi đầu STR yếu, đánh bằng mẹo, giao tiếp và đọc vị ác ý."
+Char_SoHoangDu,Sở Hoằng Du,Đường Vân Các,A (Top Server),270,300,120,0,"Bán Thần Trần Sinh + Bách Khuynh Thành + Hỏa Hồ + Nhà An Toàn 50m","AI Đồng đội chủ lực: EQ khởi đầu 0 (tăng lên 17 nhờ Lam Chi). Logic cực chuẩn, gánh combat, nhưng dễ có hành động EQ âm như nhốt khách vào nhà kho."
+Char_TaVu,Tạ Vũ,Đường Vân Các,B+,110,190,105,65,"Cá Chép Tinh + Thủy Kiếm + Cung Tên Cupid","Mỏ hỗn nhưng cực bao che người nhà; bán đạo cụ giá trên trời ở Hub (có thể mặc cả bằng EQ!)."
+Char_LangTieu,Lăng Tiêu,Đường Vân Các,A,220,210,140,85,"Phệ Hồn (Tạo ảo cảnh ký ức & tơ nghe lén)","Lạnh nhạt, cẩn trọng, chuyên đi cặp cùng Tạ Vũ và hỗ trợ tình báo."
+Char_HuaTinhNhan,Hứa Tĩnh Nhàn (Trăng Đen),Đường Vân Các,A,200,240,155,70,"Lưỡi Hái Tử Thần + Quyết đoán áp chế","Lạnh lùng tàn nhẫn, hay hành động đánh úp gây nhiễu thông tin địch."
+Char_TranLinhDan,Trần Linh Đan,Tự do (Khách VIP),C+,95,75,145,130,"Thiên Linh Cấp S Lưu Khả Linh (Cấm Ngôn Thuật) + Kim Bài Miễn Tử","Tiểu thư đỏng đảnh nhưng nhạy cảm; từng là Tiểu Dư Nhi (Chủ thể Nhà Ba Người bản nâng cấp)."
+Char_LamNhu,Lam Như (Bạch Nguyệt),Minh Quang Điện,A+,170,180,160,90,"Vấn Tâm Kiếm (Đạo cụ cốt truyện cấp S)","Chị gái Lam Chi, đội trưởng đội 1 Minh Quang; thông minh lý trí nhưng vô tình bỏ quên cảm xúc em gái."
+Char_DuongTrieuLinh,Dương Triêu Linh (Thiên Tài),Minh Quang Điện,A,160,110,75,180,"Hắc Nguyệt & Bạch Nguyệt (Tạo ảnh ảo sân khấu)","Cực giỏi giả vờ rụt rè và thao túng dư luận; đối thủ nặng ký trong phó bản Bang Hội và Sân Khấu."
+Char_DuongVan,Đường Vân (Sếp Tổng),Đường Vân Các,S,260,290,150,110,"Phân tích Video Phó Bản + Thước gỗ gõ đầu","Mẹ của Sở Hoằng Du, chủ công ty Đường Vân; chấm điểm phân tích sau mỗi chương tại Hub."

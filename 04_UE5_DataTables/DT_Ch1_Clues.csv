@@ -1,0 +1,9 @@
+---,ClueName,LocationInMap,RequireEQVision,RequireAffectionMin,SummaryText,TruthWeight,UnlocksConclusion
+Clue_01_TwoBoysFight,Hai đứa trẻ cào cấu giành mẹ,Sân trước nhà,false,0,"Anh cả nhất quyết bảo nhà chỉ có mình và em gái; em út khẳng định mình mới là con ruột và không có anh trai.",10,false
+Clue_02_PhotoTable,Bức ảnh gia đình trên bàn phải,Phòng khách - Bàn phải,false,0,"Bức ảnh có Ba, Mẹ, Em gái và Em trai út. Hoàn toàn KHÔNG có mặt người anh cả.",15,false
+Clue_03_PhotoCabinet,Bức ảnh gia đình giấu trong tủ,Phòng ngủ của Mẹ - Ngăn tủ,true,0,"Bức ảnh cũ có Ba, Mẹ, Em gái và Anh cả — chứng tỏ Anh cả từng tồn tại thật!",20,false
+Clue_04_MedicalReport,Giấy xét nghiệm bệnh bạch cầu,Phòng ngủ của Mẹ - Đáy tủ,true,0,"Hồ sơ bệnh án bệnh bạch cầu nặng (nghi là của người anh cả, da nhợt nhạt yếu ớt).",20,false
+Clue_05_MotherFishingStory,Lời kể mâu thuẫn của Bà Mẹ,Bàn ăn phòng khách,true,20,"Mẹ kể anh cả và em gái đi câu cá ở hồ về thì phát điên — [EQ 300 phát hiện: Ký ức mẹ bị chỉnh sửa, chữ thoại bị nhiễu Glitch!].",15,false
+Clue_06_LakeRumor,Tin đồn Ma Da ăn thịt trẻ em gái,Sổ tay Sở Hoằng Du (Trao đổi),false,0,"Tin đồn quanh hồ có ma da ăn thịt trẻ em gái (thực chất là câu châm biếm hủ tục 'dùng máu con gái nuôi con trai'). Ông lão câu cá nói 2 ngày nay không thấy đứa trẻ nào ra hồ.",20,false
+Clue_07_LamNhienConfession,Lời thú nhận của Lâm Nhiên,Nhà bếp (Phụ rửa bát),true,35,"Lâm Nhiên thì thầm: Lúc đó em ở trong bếp với mẹ, KHÔNG đi câu cá cùng anh! Và khi tách 2 anh em ra, mặt em chỉ có sự PHIỀN PHỨC chứ không đau lòng.",30,true
+Clue_08_MeatScraps,Vụn thịt kỳ lạ trong đống bát đĩa,Nhà bếp - Chậu rửa bát,true,35,"Trong chậu rửa bát toàn vụn thịt lạ lẫn lộn — gợi mở sự thật kinh hoàng về giấc mộng chưa nhuốm máu của Lâm Nhiên.",25,true
